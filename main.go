@@ -1,14 +1,17 @@
 // go-rot13 是 ROT13 替换密码工具（编解码同一函数，因 13+13=26）。
 // 用法：
-//   go run . <文本>           转换文本
-//   echo "Hello" | go run .   从标准输入转换（支持管道）
-//   go run . -f <文件>        转换文件内容
-//   go run . -o <文件>        把结果写到文件（可配合 -f 或 stdin）
-//   go run . -rot 13          自定义偏移量（默认 13，即标准 ROT13；如 3 即凯撒密码）
+//
+//	go run . <文本>           转换文本
+//	echo "Hello" | go run .   从标准输入转换（支持管道）
+//	go run . -f <文件>        转换文件内容
+//	go run . -o <文件>        把结果写到文件（可配合 -f 或 stdin）
+//	go run . -rot 13          自定义偏移量（默认 13，即标准 ROT13；如 3 即凯撒密码）
+//
 // 例：
-//   go run . "Hello, World!"
-//   echo "Hello" | go run .
-//   go run . -f secret.txt -o secret.rot
+//
+//	go run . "Hello, World!"
+//	echo "Hello" | go run .
+//	go run . -f secret.txt -o secret.rot
 package main
 
 import (
